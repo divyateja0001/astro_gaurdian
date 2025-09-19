@@ -49,7 +49,7 @@ const StressMonitor: React.FC<StressMonitorProps> = ({ stressLevel }) => {
               />
             </svg>
             <div className="absolute inset-0 flex flex-col items-center justify-center">
-              <span className={`text-2xl font-bold ${stress.color}`}>{stressLevel}%</span>
+              <span className={`text-2xl font-bold ${stress.color}`}>{stressLevel.toFixed(2)}%</span>
               <span className={`text-sm ${stress.color}`}>{stress.level}</span>
             </div>
           </div>

@@ -79,7 +79,9 @@ const VitalsMonitor: React.FC<VitalsMonitorProps> = ({ vitals }) => {
                   vital.min,
                   vital.max
                 )}`}>
-                  {vital.value}
+                  {typeof vital.value === 'number'
+    ? vital.value.toFixed(2)        // ✅ show two decimal places
+    : vital.value}
                 </span>
                 <span className="text-sm text-slate-400">{vital.unit}</span>
               </div>

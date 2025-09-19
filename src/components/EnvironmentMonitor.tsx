@@ -89,7 +89,9 @@ const EnvironmentMonitor: React.FC<EnvironmentMonitorProps> = ({ data }) => {
             
             <div className="space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-2xl font-bold text-white">{metric.value}</span>
+                <span className="text-2xl font-bold text-white">{typeof metric.value === 'number'
+    ? metric.value.toFixed(2)        // ✅ show two decimal places
+    : metric.value}</span>
                 <span className="text-sm text-slate-400">{metric.unit}</span>
               </div>
               
